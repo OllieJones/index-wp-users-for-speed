@@ -38,7 +38,7 @@ class Admin
   $this->plugin_name  = INDEX_WP_USERS_FOR_SPEED_NAME;
   $this->version      = INDEX_WP_USERS_FOR_SPEED_VERSION;
   $this->pluginPath   = plugin_dir_path( dirname( __FILE__ ) );
-  $this->options_name = INDEX_WP_USERS_FOR_SPEED_PREFIX . 'options';
+  $this->options_name = 'index-wp-users-for-speed-options';
   $this->indexer      = Indexer::getInstance();
 
   /* action link for plugins page */

@@ -25,6 +25,7 @@ class Deactivator {
    */
   public static function deactivate() {
 
+    wp_cache_flush();
     wp_unschedule_hook( 'index_wp_users_for_speed_repeating_task' );
     wp_unschedule_hook( 'index_wp_users_for_speed_task' );
     $sites = is_multisite() ? get_sites( [ 'fields' => 'ids' ] ) : [1];
@@ -38,6 +39,7 @@ class Deactivator {
         restore_current_blog();
       }
     }
+    wp_cache_flush();
   }
 
   private static function depopulateIndexMetadata() {

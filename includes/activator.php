@@ -30,6 +30,7 @@ class Activator {
    */
   public static function activate() {
 
+    wp_cache_flush();
     Activator::startIndexing();
   }
 
