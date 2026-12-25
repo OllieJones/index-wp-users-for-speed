@@ -157,6 +157,10 @@ If you configure your WordPress installation using composer, you may install thi
 
 ## Changelog
 
+### 1.5.0
+
+Use the WordPress 6.4 admin notice functions to render the background indexing progress notice, with a fallback for older WordPress versions.
+
 ### 1.4.2
 
 Correct an uninstallation defect, test up to WordPress 7.2
