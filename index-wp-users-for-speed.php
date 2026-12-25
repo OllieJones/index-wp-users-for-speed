@@ -52,6 +52,12 @@ const INDEX_WP_USERS_FOR_SPEED_BATCHSIZE_DEFAULT = 5000;
  * This must be smaller than INDEX_WP_USERS_FOR_SPEED_BATCHSIZE.
  */
 const INDEX_WP_USERS_FOR_SPEED_CHUNKSIZE_DEFAULT = 50;
+/**
+ * How long, in seconds, a background task may sit idle before we consider
+ * it stalled and resume it from where it stopped.
+ * Set this in wp-config.php to something higher than the runtime of your longest batch.
+ */
+const INDEX_WP_USERS_FOR_SPEED_STALLTIMEOUT_DEFAULT = 3600;
 
 /**
  * The code that runs during plugin activation.
