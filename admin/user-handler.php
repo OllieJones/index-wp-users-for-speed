@@ -43,7 +43,7 @@ class UserHandler extends WordPressHooks {
     $this->version      = INDEX_WP_USERS_FOR_SPEED_VERSION;
     $this->indexer      = Indexer::getInstance();
     $this->pluginPath   = plugin_dir_path( dirname( __FILE__ ) );
-    $this->options_name = INDEX_WP_USERS_FOR_SPEED_PREFIX . 'options';
+    $this->options_name = 'index-wp-users-for-speed-options';
 
     parent::__construct();
   }

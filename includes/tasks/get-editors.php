@@ -35,7 +35,7 @@ class GetEditors extends Task {
   public function doChunk() {
 
     $this->startChunk();
-    $userCount = get_option( INDEX_WP_USERS_FOR_SPEED_PREFIX . 'options' )['quickedit_threshold_limit'];
+    $userCount = get_option( 'index-wp-users-for-speed-options' )['quickedit_threshold_limit'];
     $editors   = [];
 
     $params = [
