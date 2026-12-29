@@ -70,7 +70,7 @@ class SelectionBox {
    * @return string
    */
   private function classes() {
-    return implode( ' ', array_unique( array_filter( $this->class ) ) );
+    return implode( ' ', array_map('esc_attr', array_unique( array_filter( $this->class ) ) ) );
   }
 
   /** Add a class name.
@@ -108,13 +108,16 @@ class SelectionBox {
    */
   public function generateSelect( $pretty = false ) {
     $o     = [];
-    $o []  = "<select name='$this->name' class='{$this->classes()}'>";
+    $name  = esc_attr( $this->name );
+    $o []  = "<select name='$name' class='{$this->classes()}'>";
     $users = $this->users;
     usort( $users, function ( $a, $b ) {
       return strnatcasecmp( $a->label, $b->label );
     } );
     foreach ( $users as $user ) {
-      $o [] = ( $pretty ? '  ' : '' ) . "<option value='$user->id'>$user->label</option>";
+      $id    = esc_attr( $user->id );
+      $label = esc_html( $user->label );
+      $o []  = ( $pretty ? '  ' : '' ) . "<option value='$id'>$label</option>";
     }
     $o [] = "</select>";
     return implode( $pretty ? PHP_EOL : '', $o );

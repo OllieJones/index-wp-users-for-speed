@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-15T21:27:09+00:00\n"
-"Project-Id-Version: Index WP Users For Speed 1.4.2\n"
+"POT-Creation-Date: 2026-12-29T21:34:49+00:00\n"
+"Project-Id-Version: Index WP Users For Speed 1.4.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/index-wp-users-for-speed\n"
 "X-Domain: index-wp-users-for-speed\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -169,7 +169,7 @@ msgstr ""
 msgid "Still counting users..."
 msgstr ""
 
-#: includes/selection-box.php:139
+#: includes/selection-box.php:142
 msgid "Type the author's name"
 msgstr ""
 
